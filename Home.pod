@@ -29,3 +29,65 @@ Welcome to the studio-ui wiki!
 </html>
 
 Dealroom Studio is an advanced animated screensaver design application for smart devices and appliances. Create animated screensavers with smart props or use the smart contract manager to exit virtual meetups.
+
+!![Dealroom Studio-youtubebanner2.png](/.attachments/Dealroom%20Studio-youtubebanner2-04998766-02aa-4cd5-a49c-ea91686033eb.png)[Dealroom Studio-Logo-2021](/.attachments/Dealroom%20Studio-Logo-2021.png-a26cd053-8a22-4e72-a383-a3c9d1715b6a.jpg)<!-- TradingView Widget BEGIN -->
+<div class="tradingview-widget-container">
+  <div class="tradingview-widget-container__widget"></div>
+  <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com" rel="noopener" target="_blank"><span class="blue-text">Ticker Tape</span></a> by TradingView</div>
+  <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+  {
+  "symbols": [
+    {
+      "proName": "FOREXCOM:SPXUSD",
+      "title": "S&P 500"
+    },
+    {
+      "proName": "FOREXCOM:NSXUSD",
+      "title": "Nasdaq 100"
+    },
+    {
+      "proName": "FX_IDC:EURUSD",
+      "title": "EUR/USD"
+    },
+    {
+      "proName": "BITSTAMP:BTCUSD",
+      "title": "BTC/USD"
+    },
+    {
+      "proName": "BITSTAMP:ETHUSD",
+      "title": "ETH/USD"
+    }
+  ],
+  "showSymbolLogo": true,
+  "colorTheme": "dark",
+  "isTransparent": false,
+  "displayMode": "adaptive",
+  "locale": "en"
+}
+  </script>
+</div>
+<!-- TradingView Widget END -->
+
+
+![](/.attachments/Beamology%20Signal%20Study-8a77f1d2-e4e7-4fc0-849a-39a6f6204ebf.jpg|)
+[[_TOC_]]
+This is the main page for the Dealroom Studio wiki. The information on this wiki is used by designers and developers of advanced animated screensavers and desktops.
+# Extensible Screensaver Engines and Suites
+Dealroom Studio is a virtual assistant suite. The application includes an ambient device dashboard used in popular VA devices such as Amazon Show and Google Home. Featuring smart attendant voice controls and theme day planner for business and residential ambient networking.
+
+Built upon a simple user friendly live screensaver and minimalistic transparent UI, Dealroom Studio uses a collaborated library to populate each scene with home and office furnishings with an ambient accent. The live screensaver provides linked content to apps and data services such as AirBnB, E-Trade, Google Earth, SpaceEngine, COLLADA, AutoDesk and others. The app is cryptocurrency friendly.
+
+## Studio Manager
+Manage 2D and 3D formats using an extensible ED-C2 interface.
+## Event Manager
+Create calendar actions and smart contracts.
+## Libraries and Runtime Manager
+System files for smart props, images and the rendering screener.
+## Package Manager
+Developer collaboration.
+## API Manager
+Use programs and data from external API's.
+## TV and Smart Device Manager
+Program remote and smart devices.
+## Schemes, Set and Scene Managers
+Publish new ED-C2 scenes on social media.
